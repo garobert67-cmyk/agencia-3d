@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agência 3D</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="logo.ico" type="image/x-icon">
+</head>
+<body>
+ <!-- CABEÇALHO -->
+    <header>
+        <h1>WebHub</h1>
+        <img src="logo.svg" alt="logo da empresa">
+    </header>
+  
+  <!-- CONTEÚDO -->
+  
+    
+            <div id="smooth-wrapper">
+                <div id="smooth-content">
+                    <main>
+                        <div class="transicao">
+                            <section id="heroi"  class="hero">
+                                <div class="bg"><img src="hero1.webp" alt=""></div>
+                                <!-- Hero -->
+                                    <video autoplay muted loop playsinline
+                                    src="https://res.cloudinary.com/dfmw9ho24/video/upload/v1781611484/0524_tywxsk.mov">
+                                    </video>
+                                    <video autoplay muted loop playsinline
+                                    src="https://res.cloudinary.com/dfmw9ho24/video/upload/v1781617681/mobile_jusehg.mov" media="(max-width: 768px)">
+                                    </video>
+
+
+                                
+                                <div class="subtitulo">
+                                    <h3>
+                                        Vamos criar algo incrivel juntos?
+                                    </h3>
+                                </div>
+                                <div class="conteudo">
+                                    <h2>
+                                        Criamos experiências digitais sob medida para marcas que querem se destacar
+                                    </h2>
+                                    <p>
+                                        Somos uma agência de desenvolvimento criativo especializada em projetos modernos, interativos e focados em conversão. Transformamos ideias em produtos digitais funcionais e escaláveis.
+                                    </p>
+                                    <div class="botoes">
+                                    <button id="1">
+                                        <a href="#">Soliticar Orçamento</a>
+                                        <img src="ARROW.svg" alt="">
+                                    </button>
+                                    <button id="bot2">
+                                        <a href="#">Entrar em contato</a>
+                                        <img src="whatsicon.svg" alt="">
+                                    </button>
+                                    </div>
+                                </div>
+                            </section>
+                            <div class="retangulo">
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                            <section class="secao2">
+                                <h2>
+                                    Não acreditamos em soluções genéricas. Cada projeto é pensado do zero, unindo estratégia, design e desenvolvimento.
+                                </h2>
+                            </section>
+                        </div>
+                
+                
+                        <section class="secao3">
+                            <h2>PROJETOS</h2>
+                            <P>
+                                Cada projeto é pensado do zero, unindo estratégia, design e desenvolvimento.
+                            </P>
+                            <div class="projetos">
+                                <img id="card1" src="projeto2.webp" alt="">
+                                <img  id="card2" src="projeto1 1.webp" alt="">
+                                <img  id="card3" src="projeto3.webp" alt="">
+                                <img  id="card4" src="projeto4.webp" alt="">
+                            </div>
+                        </section>
+                    </main>
+                    <!-- SESSÃO FINAL  -->
+                      <div class="transicao3d">
+                
+                          <section id="sec4" class="secao4">
+                                  <div class="divDiamante">
+                                      <h2>Design Único</h2>
+                                      <h2>Animações</h2>
+                                      <h2>Otimização</h2>
+                                  </div>
+                
+                              </section>
+                              <footer>
+                                  <video autoplay muted loop playsinline>
+                                    <source src="https://res.cloudinary.com/dfmw9ho24/video/upload/v1781611476/0524_1_wzmusp.mov">>
+                                  </video>
+                                  <video autoplay muted loop playsinline>
+                                    <source src="https://res.cloudinary.com/dfmw9ho24/video/upload/v1781611476/0524_1_wzmusp.mov" media="(max-width:768px)">>
+                                  </video>
+                                  <div class="esquerda">
+                                      <h1>WebHub</h1>
+                                  </div>
+                                  <div class="direita">
+                                      <h2>Seu negócio é único, seu projeto também precisa ser</h2>
+                                      <p>Pronto para transformar sua presença digital em crescimento real para o seu negócio?</p>
+                                      <div class="botoes">
+                                      <button id="1">
+                                          <a href="#">Soliticar Orçamento</a>
+                                          <img src="ARROW.svg" alt="">
+                                      </button>
+                                      <button id="bot2">
+                                          <a href="#">Entrar em contato</a>
+                                          <img src="whatsicon.svg" alt="">
+                                      </button>
+                                      </div>
+                                  </div>
+                              </footer>
+                      </div>
+                </div>
+            </div>
+                
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 1. GSAP core primeiro -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+
+<!-- 2. Plugins depois do core -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollSmoother.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+
+<!-- 3. importmap do Three.js -->
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@latest/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@latest/examples/jsm/"
+  }
+}
+</script>
+
+<!-- 4. Seu módulo por último -->
+<script type="module" src="script.js"></script>
+</body>
+</html>
